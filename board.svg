@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="Not all those who wander are lost">
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.v{font-size:34px;font-weight:800;fill:#f7cd64}
+.q{font-size:46px;font-weight:700;fill:#fff}
+.t{opacity:0;animation:tile 16s infinite both}
+@keyframes tile{0%,8%{opacity:1}10%,86%{opacity:0}90%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.t{animation:none}}
+</style>
+<rect width="960" height="300" rx="10" fill="#0c1030"/>
+<rect x="6" y="6" width="948" height="288" rx="6" fill="#161d5c"/>
+<text x="480" y="138" class="q">Not all those who</text>
+<text x="480" y="194" class="q">wander are lost</text>
+<g class="t" style="animation-delay:0.00s"><rect x="165.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="241.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:0.22s"><rect x="324.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="400.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:0.44s"><rect x="642.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="718.5" y="260.0" class="v">$600</text></g>
+<g class="t" style="animation-delay:0.66s"><rect x="801.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="877.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:0.88s"><rect x="6.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="82.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:1.10s"><rect x="165.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="241.5" y="260.0" class="v">$600</text></g>
+<g class="t" style="animation-delay:1.32s"><rect x="801.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="877.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:1.54s"><rect x="483.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="559.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:1.76s"><rect x="324.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="400.5" y="260.0" class="v">$600</text></g>
+<g class="t" style="animation-delay:1.98s"><rect x="483.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="559.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:2.20s"><rect x="801.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="877.5" y="260.0" class="v">$600</text></g>
+<g class="t" style="animation-delay:2.42s"><rect x="6.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="82.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:2.64s"><rect x="642.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="718.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:2.86s"><rect x="165.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="241.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:3.08s"><rect x="6.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="82.5" y="260.0" class="v">$600</text></g>
+<g class="t" style="animation-delay:3.30s"><rect x="324.0" y="104.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="400.5" y="162.0" class="v">$400</text></g>
+<g class="t" style="animation-delay:3.52s"><rect x="642.0" y="6.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="718.5" y="64.0" class="v">$200</text></g>
+<g class="t" style="animation-delay:3.74s"><rect x="483.0" y="202.0" width="153.0" height="92.0" rx="5" fill="#1f2a96" stroke="#161d5c" stroke-width="7"/><text x="559.5" y="260.0" class="v">$600</text></g>
+</svg>
